@@ -10,7 +10,7 @@
 ## Danh sách:
 
 <!-- Thêm thông tin của bạn ở dưới dòng này -->
-- Maintainer - HUST/IT - maintainer@example.com - @maintainer
+ - Nguyễn Toàn Dương - HUST/TE-E2 - hahatoanduong1234@gmail.com - @toanduonghehe
 
 <!-- 
 Ví dụ:
