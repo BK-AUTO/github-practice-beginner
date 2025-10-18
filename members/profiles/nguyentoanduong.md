@@ -1,5 +1,4 @@
 
-
 # 👋 Xin chào, tôi là Nguyễn Toàn Dương!
 
 ## 📊 Thông tin cơ bản
@@ -14,7 +13,6 @@
 - [✅ ] Hoàn thành các khóa học về điện tử
 - [✅ ] Tham gia dự án thực tế
 - [✅ ] Tích lũy kinh nghiệm thực tiễn cho việc học tập và làm việc sau này
-
 ## 💻 Kỹ năng đang học
 - **Ngôn ngữ lập trình:** C language
 - **Framework:** Không có 
@@ -24,9 +22,8 @@
 ## 🌟 Dự án đã làm
 1. **Hệ thống tưới tiêu tự động** - [Hệ thống về arduino]
 2. **Dự án này** - Luyện tập GitHub cơ bản 🎉
-
 ## 🎮 Sở thích
-- 🎵 Nghe nhạc: Nhạc Remix
+ 🎵 Nghe nhạc: Nhạc Remix
 - 📚 Đọc sách: Giải tích/unknown professionals 
 - ⚽ Thể thao: Bắn BI-A
 - 🎯 Khác: Chơi game
