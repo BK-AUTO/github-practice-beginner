@@ -11,6 +11,7 @@
 
 <!-- Thêm thông tin của bạn ở dưới dòng này -->
 - Maintainer - HUST/IT - maintainer@example.com - @maintainer
+- Vũ Minh Thắng - HUST/Cơ khí - vuminhthang712@gmail.com - @vuminhthang712-cloud
 
 <!-- 
 Ví dụ:
