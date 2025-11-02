@@ -1,6 +1,7 @@
 # 🎯 GitHub Practice - Beginner Level
 
-> **Repo luyện tập GitHub dành cho sinh viên mới bắt đầu**
+> **Repo luyện tập GitHub cho sinh viên hust**
+**Update by team member**
 
 ## 📖 Giới thiệu
 
