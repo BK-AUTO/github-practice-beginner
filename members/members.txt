@@ -1,16 +1,22 @@
 # 👥 Danh sách thành viên
 
+
+
+
+
 > Thêm thông tin của bạn vào danh sách này trong **Bài tập 1**
 
 ## Format:
 ```
-- [Tên đầy đủ] - [Trường/Khoa] - [Email] - [GitHub username]
-```
+
+
+
 
 ## Danh sách:
 
 <!-- Thêm thông tin của bạn ở dưới dòng này -->
-- Maintainer - HUST/IT - maintainer@example.com - @maintainer
+- [Nguyễn Công Thái] - [HUST/Kỹ thuật Ô tô] - [nguyenthai29072005@gmail.com] - [nguyencongthai29072005-ai]
+
 
 <!-- 
 Ví dụ:
