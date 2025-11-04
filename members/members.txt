@@ -4,7 +4,8 @@
 
 ## Format:
 ```
-- [Tên đầy đủ] - [Trường/Khoa] - [Email] - [GitHub username]
+- [Hoàng Văn Chí] - [HUST/CƠ khí động lực] - [chih76186@gmail.com] - [hoangchi-06
+]
 ```
 
 ## Danh sách:
