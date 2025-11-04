@@ -4,13 +4,13 @@
 
 ## Format:
 ```
-- [Tên đầy đủ] - [Trường/Khoa] - [Email] - [GitHub username]
+- [Nguyễn Duy Linh] - [Trường Cơ Khí] - [duycuong8706@gmail.com] - [duylinh8706-svbk]
 ```
 
 ## Danh sách:
 
 <!-- Thêm thông tin của bạn ở dưới dòng này -->
-- Maintainer - HUST/IT - maintainer@example.com - @maintainer
+- Nguyễn Duy Linh - HUST/TE - duycuong8706@gmail.com - @maintainer
 
 <!-- 
 Ví dụ:
