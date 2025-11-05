@@ -1,26 +1,43 @@
-# 👥 Danh sách thành viên
+# 👋 Xin chào, tôi là Nguyễn Công Thái!
 
-> Thêm thông tin của bạn vào danh sách này trong **Bài tập 1**
+## 📊 Thông tin cơ bản
+- 🎓 **Trường:** Đại học Bách Khoa Hà Nội  
+- 📚 **Khoa:** Kỹ thuật Ô tô  
+- 📅 **Năm học:** Năm 3  
+- 📧 **Email:** nguyenthai29072005@gmail.com  
+- 🐙 **GitHub:** [@nguyenthai29072005-ai](https://github.com/nguyenthai29072005-ai)
 
-## Format:
-```
-- [Tên đầy đủ] - [Trường/Khoa] - [Email] - [GitHub username]
-```
+## 🎯 Mục tiêu học tập
+- [x] Học Git/GitHub cơ bản  
+- [x] Hoàn thành các bài tập trong khóa thực hành  
+- [ ] Tham gia dự án thực tế  
+- [ ] Nâng cao kỹ năng lập trình và teamwork
 
-## Danh sách:
+## 💻 Kỹ năng đang học
+- **Ngôn ngữ lập trình:** C, Python  
+- **Framework:** (Đang tìm hiểu)  
+- **Tools:** Git, VS Code, Arduino IDE  
+- **Databases:** MySQL (cơ bản)
 
-<!-- Thêm thông tin của bạn ở dưới dòng này -->
-- Maintainer - HUST/IT - maintainer@example.com - @maintainer
+## 🌟 Dự án đã làm
+1. **Mini Arduino Project** - Điều khiển LED qua nút bấm  
+2. **Student Management (C)** - Quản lý sinh viên bằng ngôn ngữ C  
+3. **Dự án này** - Luyện tập GitHub cơ bản 🎉  
 
-<!-- 
-Ví dụ:
-- Nguyễn Văn A - HUST/CNTT - vana@gmail.com - @vana123
-- Trần Thị B - HUST/KHMT - thib@edu.vn - @thib456
--->
+## 🎮 Sở thích
+- 🎵 Nghe nhạc: Ballad, Lo-fi  
+- 📚 Đọc sách: Khoa học & công nghệ  
+- ⚽ Thể thao: Bóng đá, cầu lông  
+- 🎯 Khác: Tìm hiểu công nghệ mới và sửa đồ điện tử
+
+## 💭 Quote yêu thích
+> "Slow is smooth, smooth is fast."
+
+## 📈 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nguyenthai29072005-ai&show_icons=true&theme=radical)
 
 ---
 
-📝 **Lưu ý:** 
-- Mỗi person một dòng
-- Tuân thủ đúng format để dễ đọc
-- Profile chi tiết hơn ở thư mục `profiles/`
+**🚀 Cảm ơn bạn đã ghé thăm profile của tôi!**
+
+*Hãy kết nối với tôi qua [email](mailto:nguyenthai29072005@gmail.com) hoặc [GitHub](https://github.com/nguyenthai29072005-ai)!*
