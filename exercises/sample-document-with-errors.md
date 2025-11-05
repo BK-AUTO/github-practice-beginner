@@ -2,7 +2,7 @@
 
 > ⚠️ **Chú ý:** File này cố tình có lỗi để sinh viên luyện tập sửa. Đây là bài tập 2.
 
-##Giới thiệu về GitHub
+## Giới thiệu về GitHub
 GitHub là một platform phát triển phần mềm rất phổ biến.
 
 ### Các tính năng chính
