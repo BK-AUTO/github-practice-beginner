@@ -1,8 +1,8 @@
 # 🎯 GitHub Practice - Beginner Level
 
-> **Repo luyện tập Git & GitHub dành cho sinh viên Việt Nam**
- "✨ Updated by Nguyễn Công Thái"
-
+> **Repo luyện tập Git & GitHub dành cho sinh viên HUST và Việt **
+"🔥 Updated by team member"
+"✨ Updated by Nguyễn Công Thái"
 
 ## 📖 Giới thiệu
 
