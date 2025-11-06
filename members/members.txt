@@ -4,7 +4,7 @@
 
 ## Format:
 ```
-- [Tên đầy đủ] - [Trường/Khoa] - [Email] - [GitHub username]
+- [Vũ Văn Kiên] - [HUST/SME] - [ivu7941@gmail.com] - [ivu7941-hub]
 ```
 
 ## Danh sách:
