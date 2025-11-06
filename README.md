@@ -1,7 +1,7 @@
 # 🎯 GitHub Practice - Beginner Level
 
-> **Repo luyện tập GitHub cho sinh viên HUST
-🔥 Updated by team member**
+> **Repo luyện tập GitHub cho sinh viên HUST**
+🔥 Updated by team member
 
 ## 📖 Giới thiệu
 
