@@ -4,7 +4,7 @@
 
 ## Format:
 ```
-- [Tên đầy đủ] - [Trường/Khoa] - [Email] - [GitHub username]
+- [Nguyễn Đình Tú] - [HUST/SME] - [dinhtu2005ylvp@gmail.com] - [dinhtuBK1234]
 ```
 
 ## Danh sách:
