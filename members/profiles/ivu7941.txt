@@ -1,14 +1,14 @@
-# 👋 Xin chào, tôi là [Tên của bạn]!
+# 👋 Xin chào, tôi là [Vũ Văn David Kiên]!
 
 ## 📊 Thông tin cơ bản
-- 🎓 **Trường:** [Tên trường]
-- 📚 **Khoa:** [Tên khoa/chuyên ngành]  
-- 📅 **Năm học:** [Năm thứ mấy]
-- 📧 **Email:** [email@example.com]
-- 🐙 **GitHub:** [@username](https://github.com/username)
+- 🎓 **Trường:** [Hust]
+- 📚 **Khoa:** [CKDL/ô tô]  
+- 📅 **Năm học:** [3]
+- 📧 **Email:** [ivu7941@gmail.com]
+- 🐙 **GitHub:** [ivu7941](https://github.com/username)
 
 ## 🎯 Mục tiêu học tập
-- [ ] Học Git/GitHub cơ bản
+- [x] Học Git/GitHub cơ bản
 - [ ] Hoàn thành khóa học [tên khóa học]
 - [ ] Tham gia dự án thực tế
 - [ ] [Mục tiêu khác của bạn]
@@ -25,13 +25,13 @@
 3. **Dự án này** - Luyện tập GitHub cơ bản 🎉
 
 ## 🎮 Sở thích
-- 🎵 Nghe nhạc: [Thể loại yêu thích]
-- 📚 Đọc sách: [Thể loại/tác giả yêu thích]  
-- ⚽ Thể thao: [Môn thể thao]
-- 🎯 Khác: [Sở thích khác]
+- 🎵 Nghe nhạc: [quan họ]
+- 📚 Đọc sách: [boylove]  
+- ⚽ Thể thao: [SLEEP]
+- 🎯 Khác: [No fish, no fish]
 
 ## 💭 Quote yêu thích
-> "[Câu quote/châm ngôn bạn yêu thích]"
+> "[no game, no life]"
 
 ## 📈 GitHub Stats
 <!-- Các bạn có thể thêm GitHub stats sau khi học xong -->
