@@ -2,6 +2,8 @@
 
 > **Repo luyện tập Git & GitHub cho sinh viên Việt Nam**
   **🔥Updated by NGUYỄN DUY LINH**
+> **Repo luyện tập GitHub cho sinh viên HUST**
+  **🔥Updated by team member**
 
 ## 📖 Giới thiệu
 
