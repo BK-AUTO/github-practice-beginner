@@ -1,8 +1,9 @@
 # 🎯 GitHub Practice - Beginner Level
 
-> **Repo luyện tập GitHub dành cho sinh viên Việt Nam**
-✨ Updated by [tên bạn]
+> **Repo luyện tập Git & GitHub cho sinh viên HUST và Việt Nam**
 
+✨ Updated by [tên bạn]
+🔥 Updated by team member
 ## 📖 Giới thiệu
 
 Chào mừng bạn đến với repo luyện tập GitHub! Đây là nơi bạn sẽ học các thao tác Git/GitHub cơ bản thông qua các bài tập thực hành.
@@ -91,3 +92,4 @@ Sau khi hoàn thành tất cả bài tập, bạn sẽ có:
 ---
 
 *Made with ❤️ for Vietnamese students*
+🔥 Updated by team member
