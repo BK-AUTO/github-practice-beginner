@@ -1,0 +1,67 @@
+[1mdiff --git a/exercises/sample-document.md b/exercises/sample-document.md[m
+[1mindex 4e3b6da..cbf6c14 100644[m
+[1m--- a/exercises/sample-document.md[m
+[1m+++ b/exercises/sample-document.md[m
+[36m@@ -2,22 +2,22 @@[m
+ [m
+ > ⚠️ **Chú ý:** File này cố tình có lỗi để sinh viên luyện tập sửa. Đây là bài tập 2.[m
+ [m
+[31m-##Giới thiệu về GitHub[m
+[32m+[m[32m## Giới thiệu về GitHub[m
+ GitHub là một platform phát triển phần mềm rất phổ biến.[m
+ [m
+[31m-## Các tính năng chính[m
+[32m+[m[32m### Các tính năng chính[m
+ [m
+ - Repository hosting[m
+ - Issue tracking  [m
+ - Pull requests[m
+ - Actions (CI/CD)[m
+ [m
+[31m-## Links hữu ích[m
+[32m+[m[32m### Links hữu ích[m
+ - [Trang chủ GitHub](https://github.com)[m
+ - [Docs](https://docs.github.com) [m
+ - [Link bị hỏng](htps://broken-link.com)[m
+ [m
+[31m-Code Example[m
+[32m+[m[32m### Code Example[m
+ [m
+ Đây là ví dụ JavaScript:[m
+ [m
+[36m@@ -27,26 +27,26 @@[m [mfunction hello() {[m
+ }[m
+ ```[m
+ [m
+[31m-Image Example[m
+[32m+[m[32m## Image Example[m
+ [m
+ !(GitHub Logo)[https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png][m
+ [m
+ ### Bảng so sánh Git vs GitHub[m
+ [m
+[31m-| Tính năng | Git | GitHub[m
+[31m-|----------|-----|--------|[m
+[31m-Version Control | ✅ | ✅[m
+[31m-Remote Repository | ❌ | ✅  [m
+[31m-| Issue Tracking | ❌ | ✅ |[m
+[31m-Pull Requests | ❌ | ✅[m
+[32m+[m[32m| Tính năng         | Git |GitHub|[m
+[32m+[m[32m|-----------------  |     |      |[m
+[32m+[m[32m|Version Control    | ✅  | ✅  |[m
+[32m+[m[32m|Remote Repository  | ❌  | ✅  |[m[41m [m
+[32m+[m[32m|Issue Tracking     | ❌  | ✅  |[m
+[32m+[m[32m|Pull Requests      | ❌  | ✅  |[m
+ [m
+[31m-####Kết luận[m
+[32m+[m[32m#### Kết luận[m
+ [m
+ Git và GitHub là công cụ không thể thiếu cho developer hiện đại.[m
+ [m
+ **Để tìm hiểu thêm:**[m
+ 1. Đọc documentation[m
+[31m-2 Làm tutorial[m
+[32m+[m[32m2. Làm tutorial[m
+ 3. Practice với project thực tế[m
+ [m
+ > **Ghi chú**: File này được tạo để luyện tập sửa lỗi Markdown![m
