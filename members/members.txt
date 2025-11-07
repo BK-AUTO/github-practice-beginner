@@ -4,7 +4,7 @@
 
 ## Format:
 ```
-- [Tên đầy đủ] - [Trường/Khoa] - [Email] - [GitHub username]
+- [nguyễn văn tú ] - [hust/ctt] - [tu24102005] - [nvtu24005-lgtm]
 ```
 
 ## Danh sách:
