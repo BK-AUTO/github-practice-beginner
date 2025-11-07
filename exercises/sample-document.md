@@ -7,9 +7,9 @@ GitHub là một platform phát triển phần mềm rất phổ biến.
 
 ### Các tính năng chính
 
-* Repository hosting
+- Repository hosting
 - Issue tracking  
-* Pull requests
+- Pull requests
 - Actions (CI/CD)
 
 ### Links hữu ích
