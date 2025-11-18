@@ -26,7 +26,7 @@
 - ⚽ Thể thao: Pickelball, Bóng bàn
 
 ## Câu nói yêu thích
-> "ĐÚNG rồiiiiii,học phải học như thế, ở phổ thông người ta ko dạy đâu!"
-> "Rất đẹp, nên là rất khó hiểu!"
+> "ĐÚNG rồiiiiii,học phải học như thế, ở phổ thông người ta ko dạy đâu!" 
+Rất đẹp, nên là rất khó hiểu!"
 ---
 **🚀 Cảm ơn bạn đã ghé thăm profile của tôi!**
