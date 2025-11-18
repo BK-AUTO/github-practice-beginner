@@ -11,7 +11,7 @@
 
 <!-- Thêm thông tin của bạn ở dưới dòng này -->
 - Maintainer - HUST/IT - maintainer@example.com - @maintainer
-
+- Dong The Thang - HUST/Kỹ thuật Ô tô - dongthethang0210@gmail.com - @dongthethang2k15kkk 
 <!-- 
 Ví dụ:
 - Nguyễn Văn A - HUST/CNTT - vana@gmail.com - @vana123
