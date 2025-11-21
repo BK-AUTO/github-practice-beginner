@@ -10,6 +10,7 @@
 ## Danh sách:
 
 <!-- Thêm thông tin của bạn ở dưới dòng này -->
+- Văn Tiến Dũng - HUST/KTOT - vantiendung08012007@gmail.com - vant11dung
 - Maintainer - HUST/IT - maintainer@example.com - @maintainer
 
 <!-- 
