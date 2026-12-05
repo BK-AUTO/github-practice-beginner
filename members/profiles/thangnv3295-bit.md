@@ -14,9 +14,9 @@
 - [x] Siuuuu to giữa thư viện Tạ Quang Bửu farm bá khí
 
 ## 💻 Kỹ năng đang học
-- **Ngôn ngữ lập trình:** C/C++, Matlab
-- **Framework:** Arrduino, Matlab/Simulink
-- **Tools:** Git, VS Code
+- **Ngôn ngữ lập trình:** ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=white),![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white),![MATLAB](https://img.shields.io/badge/-MATLAB-0076A8?style=flat&logoColor=white)
+- **Framework:** ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=arduino&logoColor=white), ![MATLAB/Simulink](https://img.shields.io/badge/-MATLAB%2FSimulink-0076A8?style=flat&logoColor=white)
+- **Tools:** ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white), ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 - **Databases:** chưa có
 
 ## 🌟 Dự án đã làm
@@ -24,7 +24,7 @@
 4. **Dự án cuối khóa Matlab-Simulink**
 
 ## 🎮 Sở thích
-- 🎵 Nghe nhạc: Nhạc Sơn Tùng, rap
+- 🎵 Nghe nhạc: Nhạc Sơn Tùng, rap 
 - 📚 Đọc sách: Doraemon  
 - ⚽ Thể thao: Đá bóng
 - 🎯 Khác: Ăn, ngủ
