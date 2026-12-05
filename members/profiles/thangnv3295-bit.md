@@ -14,7 +14,7 @@
 - [x] Siuuuu to giữa thư viện Tạ Quang Bửu farm bá khí
 
 ## 💻 Kỹ năng đang học
-- **Ngôn ngữ lập trình:** C/C++
+- **Ngôn ngữ lập trình:** C/C++, Matlab
 - **Framework:** Arrduino, Matlab/Simulink
 - **Tools:** Git, VS Code
 - **Databases:** chưa có
@@ -24,7 +24,7 @@
 4. **Dự án cuối khóa Matlab-Simulink**
 
 ## 🎮 Sở thích
-- 🎵 Nghe nhạc: Nhạc Sơn Tùng
+- 🎵 Nghe nhạc: Nhạc Sơn Tùng, rap
 - 📚 Đọc sách: Doraemon  
 - ⚽ Thể thao: Đá bóng
 - 🎯 Khác: Ăn, ngủ
