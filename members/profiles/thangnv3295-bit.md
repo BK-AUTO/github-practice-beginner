@@ -34,7 +34,7 @@
 
 ## 📈 GitHub Stats
 <!-- Các bạn có thể thêm GitHub stats sau khi học xong -->
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thangnv3295-bit&show_icons=true&theme=radical)
 
 ---
 
