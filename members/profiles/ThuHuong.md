@@ -24,7 +24,7 @@
 ## 🎮 Sở thích
 - 🎵 Nghe nhạc: vocaloid
 - 📚 Đọc sách: manga 
-- 🎯 Khác: ngủ
+- 🎯 Khác: ngủ, ăn hại
 
 ## 💭 Quote yêu thích
 > "Đi ngủ đi"
