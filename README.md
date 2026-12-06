@@ -2,7 +2,9 @@
 
 
 > **Repo luyện tập Git & GitHub cho sinh viên HUST và Việt Nam**
-✨ Updated by [tên bạn]
+
+✨ Updated by Nguyễn Văn Thắng  
+
 🔥 Updated by team member
 
 ## 📖 Giới thiệu
