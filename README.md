@@ -1,6 +1,8 @@
 # 🎯 GitHub Practice - Beginner Level
 
-> **Repo luyện tập GitHub cho sinh viên HUST** 🔥 Updated by team member
+>  **Repo luyện tập GitHub - Collaborative Learning cho sinh viên**
+    
+    🤝 Được cập nhật bởi team: [tên bạn] & team member
 
 ## 📖 Giới thiệu
 
