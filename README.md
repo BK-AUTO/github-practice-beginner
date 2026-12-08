@@ -1,12 +1,10 @@
 # 🎯 GitHub Practice - Beginner Level
 
-<<<<<<< HEAD
-> **Repo luyện tập Git & GitHub cho sinh viên Việt Nam**  
-✨ Updated by Nguyễn Văn Thắng
-=======
-> **Repo luyện tập GitHub dành cho sinh viên HUST**  
-🔥Updated by team member
->>>>>>> team-member/update-readme
+> **Repo luyện tập Git & GitHub cho sinh viên HUST và Việt Nam**
+
+✨ Updated by Nguyễn Văn Thắng  
+
+🔥 Updated by team member
 
 ## 📖 Giới thiệu
 
