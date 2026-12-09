@@ -33,7 +33,7 @@ function hello() {
 
 ### Bảng so sánh Git vs GitHub
 
-| Tính năng | Git | GitHub
+| Tính năng | Git | GitHub|
 |----------|-----|--------|
 |Version Control | ✅ | ✅|
 |Remote Repository | ❌ | ✅ | 
