@@ -131,14 +131,14 @@ Trong thực tế, nhiều người cùng làm việc trên một repo. Điều 
 
 ## ✅ Checklist hoàn thành
 
-- [x] Đã tạo branch team-member và sửa README.md
-- [x] Đã tạo branch cá nhân và sửa cùng phần README.md
-- [x] Đã thực hiện merge gây ra conflict
-- [x] Đã hiểu được conflict markers (`<<<<<<<`, `=======`, `>>>>>>>`)
-- [x] Đã giải quyết conflict một cách hợp lý
-- [x] Đã xóa sạch tất cả conflict markers
-- [x] Đã commit resolution với message rõ ràng
-- [x] Đã push và tạo Pull Request
+- [ ] Đã tạo branch team-member và sửa README.md
+- [ ] Đã tạo branch cá nhân và sửa cùng phần README.md
+- [ ] Đã thực hiện merge gây ra conflict
+- [ ] Đã hiểu được conflict markers (`<<<<<<<`, `=======`, `>>>>>>>`)
+- [ ] Đã giải quyết conflict một cách hợp lý
+- [ ] Đã xóa sạch tất cả conflict markers
+- [ ] Đã commit resolution với message rõ ràng
+- [ ] Đã push và tạo Pull Request
 
 ---
 
