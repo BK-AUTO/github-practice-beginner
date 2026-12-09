@@ -4,14 +4,13 @@
 
 ## Format:
 ```
-- Nguyễn Văn Thắng - HUST/CKĐL - thang.nv3295@gmail.com - thangnv3295-bit
+- [Tên đầy đủ] - [Trường/Khoa] - [Email] - [GitHub username]
 ```
 
 ## Danh sách:
 
 <!-- Thêm thông tin của bạn ở dưới dòng này -->
-- Maintainer - HUST/IT - maintainer@example.com - @maintainer
-
+- Nguyễn Văn Thắng - HUST/CKĐL - thang.nv3295@gmail.com - @thangnv3295-bit- Nguyễn Văn Thắng - HUST/CKĐL - thang.nv3295@gmail.com - @thangnv3295-bit- Nguyễn Văn Thắng - HUST/CKĐL - thang.nv3295@gmail.com - @thangnv3295-bit
 <!-- 
 Ví dụ:
 - Nguyễn Văn A - HUST/CNTT - vana@gmail.com - @vana123
