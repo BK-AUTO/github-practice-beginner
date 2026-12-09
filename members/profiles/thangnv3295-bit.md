@@ -30,7 +30,7 @@
 - 🎯 Khác: Ăn, ngủ
 
 ## 💭 Quote yêu thích
-> "Anh chỉ nói với chú như thế thôi. Còn có những lúc trong túi anh chả có nghìn nào. Nhưng Ra đường anh vẫn ngậm tăm không ai biết là mình đói em..."
+> "Anh chỉ nói với chú như thế thôi. Còn có những lúc trong túi anh chả có nghìn nào. Nhưng Ra đường anh vẫn ngậm tăm không ai biết là mình đói"
 
 ## 📈 GitHub Stats
 <!-- Các bạn có thể thêm GitHub stats sau khi học xong -->
